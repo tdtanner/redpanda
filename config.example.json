@@ -1,0 +1,32 @@
+{
+  "_comment": "Copy this file to config.json and fill in your Redpanda cluster details. config.json is gitignored.",
+
+  "environments": {
+    "acceptance": {
+      "name": "Acceptance",
+      "api_base": "https://api-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "console_base": "https://console-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "cluster": "redpanda"
+    },
+    "staging": {
+      "name": "Staging",
+      "api_base": "https://api-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "console_base": "https://console-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "cluster": "redpanda"
+    },
+    "production": {
+      "name": "Production",
+      "api_base": "https://api-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "console_base": "https://console-XXXXXXXX.CLUSTERID.byoc.prd.cloud.redpanda.com",
+      "cluster": "redpanda"
+    }
+  },
+
+  "auth": {
+    "_comment": "OAuth2 client credentials. Get these from Redpanda Cloud Console > Security > Service Accounts.",
+    "token_url": "https://auth.prd.cloud.redpanda.com/oauth/token",
+    "client_id": "YOUR_CLIENT_ID",
+    "client_secret": "YOUR_CLIENT_SECRET",
+    "audience": "cloudv2-production.redpanda.cloud"
+  }
+}
